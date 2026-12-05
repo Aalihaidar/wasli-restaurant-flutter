@@ -126,11 +126,14 @@ Look at the **Actions** tab (or `gh run list`) and tick only what was seen.
 - [x] (c) A pull request that changes only Dart code runs the web build and **skips** the two Android jobs (2026-11-25,
       pull request #19: **Web** ran, both Android jobs were skipped; #18, which changed `pubspec.yaml`, ran them)
 - [x] (d) A merge into `develop` starts **no Build run** (2026-11-19, merge of #12: no Build run after it)
-- [ ] (e) **Actions, Build, Run workflow** from `develop` with `staging` works and refreshes the draft "Staging"
+- [x] (e) **Actions, Build, Run workflow** from `develop` with `staging` works and refreshes the draft "Staging"
+      (2026-11-27, run 45969828928: signed Android, web and the staging draft release jobs succeeded)
 - [ ] (f) A manual run of `production` from `develop`, or of `staging` from a topic branch, fails at once with the
       "Wrong branch for this environment" message
-- [ ] (g) The release pull request `develop` → `main` runs **CI** only, no Build
-- [ ] (h) The merge of the release pull request into `main` runs **one** Build and fills the draft `v<version>`
+- [x] (g) The release pull request `develop` → `main` runs **CI** only, no Build (2026-12-05, pull request #38: **CI** and
+      **PR labels** ran, **Build** did not)
+- [x] (h) The merge of the release pull request into `main` runs **one** Build and fills the draft `v<version>`
+      (2026-12-05, merge of #38: one run, 47492787028, and the draft `v0.1.0` was checked on the Releases page)
 
 ## Phase 3: GitHub repository settings (after the first pull request has run CI)
 
