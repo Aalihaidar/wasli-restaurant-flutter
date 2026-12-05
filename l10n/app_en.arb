@@ -1,0 +1,97 @@
+{
+  "@@locale": "en",
+  "appTitle": "Wasli Restaurant",
+  "@appTitle": {
+    "description": "The name of the app, shown in the browser tab, the task switcher and the first screen."
+  },
+  "startupLoading": "Loading",
+  "@startupLoading": {
+    "description": "The spoken label of the progress indicator on the start screen."
+  },
+  "startupWakingServer": "Waking up the server. This can take up to a minute.",
+  "@startupWakingServer": {
+    "description": "Shown on the start screen when the server takes more than 3 seconds to answer (a free server sleeps when it is not used)."
+  },
+  "retry": "Try again",
+  "@retry": {
+    "description": "The button on the start screen after a failure."
+  },
+  "failureNetwork": "Can''t reach the server. Check the connection and try again.",
+  "@failureNetwork": {
+    "description": "The message when a call got no answer: offline, dropped or timed out."
+  },
+  "failureServer": "The server had a problem. Try again in a moment.",
+  "@failureServer": {
+    "description": "The message for a server error (5xx)."
+  },
+  "failureThrottled": "Too many requests. Wait a moment and try again.",
+  "@failureThrottled": {
+    "description": "The message when the server asks the app to slow down (429)."
+  },
+  "failureGeneric": "Something went wrong. Try again.",
+  "@failureGeneric": {
+    "description": "The message for any other failure."
+  },
+  "requestIdLabel": "Request ID",
+  "@requestIdLabel": {
+    "description": "The label before the request ID on a failure screen, so a problem can be found in the server logs."
+  },
+  "loginTitle": "Staff sign in",
+  "@loginTitle": {
+    "description": "The heading of the sign-in screen."
+  },
+  "loginUsername": "Username",
+  "@loginUsername": {
+    "description": "The label of the username field on the sign-in screen."
+  },
+  "loginPassword": "Password",
+  "@loginPassword": {
+    "description": "The label of the password field on the sign-in screen."
+  },
+  "loginSubmit": "Sign in",
+  "@loginSubmit": {
+    "description": "The button that signs the member in."
+  },
+  "loginSigningIn": "Signing in",
+  "@loginSigningIn": {
+    "description": "The spoken label of the progress indicator while signing in."
+  },
+  "loginFieldRequired": "This field is required.",
+  "@loginFieldRequired": {
+    "description": "Shown under a sign-in field that was left empty."
+  },
+  "loginWrongCredentials": "Wrong username or password.",
+  "@loginWrongCredentials": {
+    "description": "Shown when the server refuses the username or password (401)."
+  },
+  "loginNoRestaurant": "This account is not linked to a restaurant.",
+  "@loginNoRestaurant": {
+    "description": "Shown when the account signed in but has no restaurant (403 on the profile)."
+  },
+  "signOut": "Sign out",
+  "@signOut": {
+    "description": "The button that ends the session."
+  },
+  "homeSignedInAs": "Signed in as {name}",
+  "@homeSignedInAs": {
+    "description": "Says who is signed in, on the first screen.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Sara"
+      }
+    }
+  },
+  "roleAdmin": "Admin",
+  "@roleAdmin": {
+    "description": "The label of the admin role."
+  },
+  "roleCashier": "Cashier",
+  "@roleCashier": {
+    "description": "The label of the cashier role."
+  },
+  "roleUnknown": "Staff",
+  "@roleUnknown": {
+    "description": "The label of a role this version of the app does not know."
+  }
+}

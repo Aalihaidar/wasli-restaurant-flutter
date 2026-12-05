@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 0.1.0+1
 
 environment:
-  flutter: 3.50.0
+  flutter: 3.50.1
   sdk: ^3.14.0
 
 # Dependencies specify other packages that your package needs in order to work.
@@ -33,8 +33,14 @@ dependencies:
   dio: ^5.11.1
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  flutter_secure_storage: ^11.2.0
   flutter_web_plugins:
     sdk: flutter
+  go_router: ^18.1.4
+  intl: ^0.20.3
   json_annotation: ^4.12.0
   material_ui: ^1.11.1
   retrofit: ^4.10.0
@@ -62,6 +68,19 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  # Rubik, one family for Latin and Arabic (SIL Open Font License; the licence text is shown on the licence page). It is
+  # a variable font: the weight comes from the `wght` axis (theme/typography.dart). Bundled, never downloaded at start.
+  fonts:
+    - family: Rubik
+      fonts:
+        - asset: assets/fonts/Rubik-VariableFont_wght.ttf
+
+  assets:
+    - assets/fonts/Rubik-OFL.txt
+
+  # Runs `flutter gen-l10n` (l10n.yaml) on pub get, run, test and build, so the labels in l10n/*.arb become code.
+  generate: true
 
   # To add assets to your application, add an assets section, like this:
   # assets:
